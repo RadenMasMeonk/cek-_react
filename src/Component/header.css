@@ -1,0 +1,21 @@
+/* Container banner promo paling atas */
+.nav_div {
+  width: 100%;
+  background-color: #eb07d8; /* Warna biru medium seperti di referensi */
+  padding: 10px 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+/* Teks promo di tengah */
+.nav {
+  margin: 0; /* Menghapus margin bawaan tag <p> agar tinggi banner pas */
+  color: #ffffff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+  text-align: center;
+}

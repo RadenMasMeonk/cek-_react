@@ -1,0 +1,89 @@
+/* Container utama dengan background gambar penuh */
+.Home_Container {
+  width: 100%;
+  min-height: 85vh; /* Tinggi layar hero */
+  /* Ganti path gambar di bawah sesuai lokasi file gambarmu */
+  background-image: url('./Images/image_14aac482.jpg'); 
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center; /* Posisi kartu tepat di tengah secara vertikal */
+  position: relative;
+}
+
+/* Pembungkus area konten agar sejajar rapi dari kiri */
+.Data {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 60px; /* Jarak kartu dari tepi kiri layar */
+}
+
+/* Kotak kartu putih melayang */
+.home_Container {
+  background-color: #ffffff;
+  max-width: 480px;
+  padding: 44px 48px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  text-align: left;
+}
+
+/* Judul utama (seperti teks "Hair" di gambar) */
+.home_Container h1 {
+  font-family: Georgia, 'Times New Roman', serif; /* Font serif klasik seperti di contoh */
+  font-size: 38px;
+  font-weight: 700;
+  color: #121c38; /* Warna biru dongker gelap */
+  margin: 0 0 16px 0;
+}
+
+/* Paragraf deskripsi */
+.home_Container p {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
+  color: #4b5563;
+  margin: 0 0 28px 0;
+}
+
+/* Tombol lonjong (pill button) biru dongker */
+.Game_button {
+  background-color: #121c38;
+  color: #ffffff;
+  border: none;
+  padding: 14px 30px;
+  border-radius: 999px; /* Membuat sudut melengkung penuh (lonjong) */
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+.Game_button:hover {
+  background-color: #1e2d59;
+  transform: translateY(-4px);
+}
+
+/* Responsif untuk layar HP */
+@media (max-width: 768px) {
+  .Home_Container {
+    min-height: 70vh;
+    padding: 24px 0;
+  }
+
+  .Data {
+    padding: 0 20px;
+  }
+
+  .home_Container {
+    padding: 28px 24px;
+    max-width: 100%;
+    background-color: rgba(255, 255, 255, 0.94); /* Sedikit transparan di HP agar gambar tetap terlihat */
+  }
+
+  .home_Container h1 {
+    font-size: 28px;
+  }
+}

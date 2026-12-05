@@ -1,0 +1,76 @@
+/* Reset margin/padding bawaan agar navbar menempel rapi di atas */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Pembungkus utama navbar (mengatur tata letak kiri & kanan) */
+.Nav_box {
+  width: 100%;
+  height: 65px;
+  background-color: #1e293b; /* Biru gelap modern */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 5%;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+/* Tulisan "my shop" di sebelah kiri */
+.my_shop {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #ffffff;
+  text-transform: capitalize;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.my_shop:hover {
+  color: #38bdf8;
+}
+
+/* Container ikon keranjang & angka badge di sebelah kanan */
+.cart {
+  position: relative;
+  display: flex;
+  align-items: center;
+  color: #ffffff;
+  cursor: pointer;
+  padding: 6px;
+}
+
+/* Ikon tas belanja (span pertama di dalam .cart) */
+.cart span:nth-child(1) {
+  display: flex;
+  align-items: center;
+  font-size: 1.8rem;
+  transition: transform 0.2s ease;
+}
+
+.cart:hover span:nth-child(1) {
+  transform: scale(1.08);
+}
+
+/* Angka jumlah item "0" (span kedua di dalam .cart) */
+.cart span:nth-child(2) {
+  position: absolute;
+  top: -2px;
+  right: -4px;
+  background-color: #ef4444; /* Merah cerah untuk notifikasi jumlah */
+  color: #ffffff;
+  font-size: 0.75rem;
+  font-weight: 700;
+  min-width: 19px;
+  height: 19px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0 4px;
+}

@@ -7,6 +7,7 @@ import MenuIcon from '@mui/icons-material/Menu';
 import CloseIcon from '@mui/icons-material/Close';
 import ShoppingBagOutlinedIcon from '@mui/icons-material/ShoppingBagOutlined';
 import { useState } from 'react';
+import Header from './header.jsx'
 
 
 const Navbar = () => {
@@ -28,7 +29,9 @@ const Navbar = () => {
 ];
 
   return (
-    <header className="navbar_container">
+    <>
+    <Header/>
+    <div className="navbar_container">
       {/* Baris 1: Search Bar & Tombol Close */}
       
 
@@ -87,7 +90,8 @@ const Navbar = () => {
 </div>
 
 {menu && <div className="side_menu_overlay" onClick={MenuHandler}></div>}
-    </header>
+    </div>
+    </>
   );
 };
 

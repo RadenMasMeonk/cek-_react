@@ -1,0 +1,91 @@
+/* Pembungkus daftar semua kartu produk (di amazon.js) */
+section {
+  width: 90%;
+  max-width: 1200px;
+  margin: 40px auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+}
+
+/* Bingkai luar kartu */
+.cards {
+  background-color: #ffffff;
+  border: 1.5px solid #9ca3af;
+  border-radius: 18px;
+  padding: 6px; /* Jarak antara garis luar dan garis dalam */
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cards:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Bingkai dalam kartu */
+.card_inner {
+  border: 1px solid #d1d5db;
+  border-radius: 13px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+/* Kotak gambar produk */
+.image_box {
+  width: 100%;
+  height: 230px;
+  background-color: #e5e7eb;
+  overflow: hidden;
+  margin-bottom: 18px;
+}
+
+.image_box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Area teks judul, harga, dan tombol */
+.details {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  flex-grow: 1;
+}
+
+/* Judul produk */
+.details p:nth-child(1) {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 6px;
+}
+
+/* Harga produk */
+.details p:nth-child(2) {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #9ca3af;
+  margin-bottom: 18px;
+}
+
+/* Tombol Add to Cart berbentuk pill */
+.details button {
+  margin-top: auto;
+  width: 100%;
+  padding: 12px 20px;
+  background-color: #091138;
+  color: #ffffff;
+  border: none;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.details button:hover {
+  background-color: #162366;
+}
