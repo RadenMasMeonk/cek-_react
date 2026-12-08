@@ -1,13 +1,16 @@
 import React from 'react'
 import list from '../data.js'
-import Shopcart from './Shopcart'
-const amazon = () => {
+import Shopcart from './Shopcart.jsx'
+import {useState} from 'react'
+import { List } from '@mui/material'
+const Amazon = ({handleClick}) => {
+  
   return (
     <div>
         <section>
 {
-        list.map((item)=>(
-            <Shopcart key={item.id} item={item} />
+        list.map((list1)=>(
+            <Shopcart key={list1.id} item={list1} handleClick={handleClick} />
         ))
      }
         </section>
@@ -16,4 +19,4 @@ const amazon = () => {
   )
 }
 
-export default amazon
+export default Amazon

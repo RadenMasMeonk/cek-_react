@@ -1,6 +1,6 @@
 import React from 'react'
 import './Home.css'
-import Cartform from './cartform.js'
+import Cartform from './Cartform.js'
 
 const Home = () => {
 
