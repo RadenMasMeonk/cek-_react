@@ -1,0 +1,36 @@
+.warning {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background-color: #ef4444;
+  color: white;
+  padding: 14px 22px;
+  border-radius: 8px;
+  font-weight: bold;
+  font-family: sans-serif;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  z-index: 9999;
+
+  /* Jalankan animasi selama 2 detik (samakan dengan angka 2000 di Cartform.js) */
+  animation: fadeInOut 2s ease-in-out forwards;
+}
+
+/* Tahapan animasi dari 0% (awal) sampai 100% (selesai) */
+@keyframes fadeInOut {
+  0% {
+    opacity: 0;
+    transform: translateY(15px); /* Mulai agak ke bawah & transparan */
+  }
+  15% {
+    opacity: 1;
+    transform: translateY(0);    /* Muncul penuh & naik ke posisi normal */
+  }
+  80% {
+    opacity: 1;
+    transform: translateY(0);    /* Diam terbaca sampai detik ke-1,6 */
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(15px); /* Perlahan memudar hilang di detik ke-2 */
+  }
+}
