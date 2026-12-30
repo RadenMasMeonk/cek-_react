@@ -1,6 +1,6 @@
 import React from 'react'
 import Navbar from './CartComponent/Navbar.jsx'
-import Amazon from './CartComponent/Amazon.js'
+import Amazon from './CartComponent/amazon.js'
 import { useState } from 'react'
 import Cart from './CartComponent/Cart.jsx'
 import './Style/Cartform.css'
